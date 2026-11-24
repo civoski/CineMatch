@@ -18,6 +18,9 @@ type MovieRecommendationsProps = {
 export function MovieRecommendations({
   recommendations,
 }: MovieRecommendationsProps) {
+  return null;
+
+  /*
   if (recommendations.length === 0) {
     return null;
   }
@@ -62,4 +65,5 @@ export function MovieRecommendations({
       </div>
     </div>
   );
+  */
 }
