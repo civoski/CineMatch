@@ -32,7 +32,7 @@ export function LandingHero() {
 
         <div className="mt-2">
           <span className="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-2 text-lg font-semibold tracking-widest text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-lg">
-            Trae tu lista de IMDb, TMDb o Letterboxd y descubre tu cinefilia.
+            Importa tu lista de IMDb, TMDb o Letterboxd y descubre tu cinefilia. Pasea por tus gustos.
             <br />
             Genera rankings de cineastas según la puntuación que le has dado a cada film.
             <br />
