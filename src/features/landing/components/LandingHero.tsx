@@ -32,11 +32,10 @@ export function LandingHero() {
 
         <div className="mt-2">
           <span className="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-2 text-lg font-semibold tracking-widest text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-lg">
-            Trae tu lista de IMDb, TMDb o Letterboxd y descubre tu cinefilia 
-            elaborando tus propios ránkings en base a la puntuación que le has dado.
-            Podrás saber quien es el Director que más veces aparece
-            en los films de tu lista con puntuación (Ej):8 o más. Lo mismo con Guionista,
-            Director de Fotografía, Actores, Musicalización, Año y Género.
+            Trae tu lista de IMDb, TMDb o Letterboxd y descubre tu cinefilia. 
+            Genera tus ránkings de cineastas en base a la puntuación que le has dado a cada film.
+            
+            
           </span>
         </div>
 
