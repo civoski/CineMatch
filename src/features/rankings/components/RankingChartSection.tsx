@@ -98,20 +98,22 @@ export function RankingChartSection({
       <ChartSelector value={chartType} onValueChange={onChartTypeChange} />
 
       <div className="border border-border/40 rounded-xl bg-card/20 backdrop-blur-xl p-4 md:p-6 overflow-x-hidden transition-[background-color,border-color] duration-200 hover:bg-card/30 hover:border-border/60">
-        <header className="mb-4">
-          <h3 className="text-lg font-semibold">
-            {chartType === "bar" && "Comparación por cantidad de películas"}
-            {chartType === "pie" && "Distribución porcentual"}
+        {/*
+         <header className="mb-4">
+         <h3 className="text-lg font-semibold">
+         {chartType === "bar" && "Comparación por cantidad de películas"}
+         {chartType === "pie" && "Distribución porcentual"}
           </h3>
           <p className="text-sm text-muted-foreground">
            {chartType === "bar" &&
            "Visualiza cuántas películas tienes de cada " +
-          TYPE_LABELS[type]}
-            {chartType === "pie" &&
-          "Proporción de tu colección por " +
-      TYPE_LABELS[type]}
-</p>
-        </header>
+           TYPE_LABELS[type]}
+           {chartType === "pie" &&
+           "Proporción de tu colección por " +
+           TYPE_LABELS[type]}
+          </p>
+          </header>
+        */}
 
         {renderChart()}
       </div>
