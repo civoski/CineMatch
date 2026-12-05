@@ -67,7 +67,7 @@ export function RankingsExpandedView({
     setSelectedIndex((prev) => (prev === index ? null : index));
   }, []);
 
-  return (
+    return (
     <div className="space-y-6">
       {/* Header */}
       <div className="flex items-center justify-between gap-4">
@@ -81,14 +81,16 @@ export function RankingsExpandedView({
         )}
         {/*
         <div className="flex-1 text-center">
-         <h2 className="text-2xl md:text-3xl font-bold text-foreground">
-         {TYPE_LABELS[type]}
-         </h2>
-         <p className="text-sm text-muted-foreground mt-1">
-         Análisis detallado con gráficos interactivos
-         </p>
+          <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+            {TYPE_LABELS[type]}
+          </h2>
+          <p className="text-sm text-muted-foreground mt-1">
+            Análisis detallado con gráficos interactivos
+          </p>
         </div>
         */}
+      </div>
+
       {/* Panel único con gráficos + detalles */}
       <RankingsGraphicsPanel
         data={data}
