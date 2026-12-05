@@ -70,7 +70,7 @@ export function RankingsExpandedView({
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between gap-4 pb-4 border-b border-border/50">
+      <div className="flex items-center justify-between gap-4">
         {onBack ? (
           <Button onClick={onBack} variant="ghost" size="sm" className="gap-2">
             <ArrowLeft className="h-4 w-4" />
@@ -79,17 +79,16 @@ export function RankingsExpandedView({
         ) : (
           <div className="w-[120px]" />
         )}
+        {/*
         <div className="flex-1 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-foreground">
-            {TYPE_LABELS[type]}
-          </h2>
-          <p className="text-sm text-muted-foreground mt-1">
-            Análisis detallado con gráficos interactivos
-          </p>
+         <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+         {TYPE_LABELS[type]}
+         </h2>
+         <p className="text-sm text-muted-foreground mt-1">
+         Análisis detallado con gráficos interactivos
+         </p>
         </div>
-        <div className="w-[120px]" />
-      </div>
-
+        */}
       {/* Panel único con gráficos + detalles */}
       <RankingsGraphicsPanel
         data={data}
