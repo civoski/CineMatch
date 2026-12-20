@@ -47,29 +47,33 @@ export function RankingStatsGrid({
   totalUniqueItems,
   typeLabel,
 }: RankingStatsGridProps) {
-  return (
-    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
-      <StatCard
-        label="Total en Top 10"
-        value={totalMoviesInTop10}
-        suffix="películas"
-      />
-      <StatCard
-        label="Líder"
-        value={leaderKey}
-        suffix={`${leaderCount} películas`}
-      />
-      <StatCard
-        label="Promedio"
-        value={averageRating}
-        suffix="rating"
-        prefix="★"
-      />
-      <StatCard
-        label={typeLabel}
-        value={totalUniqueItems}
-        suffix="únicos"
-      />
-    </div>
+    return (
+    <>
+      {/*
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
+        <StatCard
+          label="Total en Top 10"
+          value={totalMoviesInTop10}
+          suffix="películas"
+        />
+        <StatCard
+          label="Líder"
+          value={leaderKey}
+          suffix={`${leaderCount} películas`}
+        />
+        <StatCard
+          label="Promedio"
+          value={averageRating}
+          suffix="rating"
+          prefix="★"
+        />
+        <StatCard
+          label={typeLabel}
+          value={totalUniqueItems}
+          suffix="únicos"
+        />
+      </div>
+      */}
+    </>
   );
 }

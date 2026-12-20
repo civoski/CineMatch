@@ -134,7 +134,7 @@ export function RankingsSection({ userId }: RankingsSectionProps) {
                 <TabsTrigger
                   key={type.value}
                   value={type.value}
-                  className="shrink-0 data-[state=active]:bg-background/80 data-[state=active]:backdrop-blur-sm text-xs md:text-sm transition-all duration-200"
+                  className="shrink-0 text-xs md:text-sm transition-all duration-200 data-[state=active]:border-2 data-[state=active]:border-primary data-[state=active]:bg-primary/15 data-[state=active]:text-primary data-[state=active]:font-semibold data-[state=active]:shadow-[0_0_8px_hsl(var(--primary)/0.25)]"
                 >
                   {type.label}
                 </TabsTrigger>

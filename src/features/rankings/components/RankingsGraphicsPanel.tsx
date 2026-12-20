@@ -82,13 +82,14 @@ export function RankingsGraphicsPanel({
   if (data.length === 0) {
     return (
       <div className="flex flex-col gap-8">
-        {/* Header */}
+       {/*
         <div className="space-y-1">
-          <h3 className="text-xl font-bold text-foreground">Análisis Visual</h3>
-          <p className="text-sm text-muted-foreground">
-            Gráficos interactivos de tus preferencias cinematográficas
-          </p>
-        </div>
+        <h3 className="text-xl font-bold text-foreground">Análisis Visual</h3>
+        <p className="text-sm text-muted-foreground">
+        Gráficos interactivos de tus preferencias cinematográficas
+       </p>
+      </div>
+      */}
 
         <EmptyState
           icon={<SlidersHorizontal className="h-12 w-12" />}
@@ -101,13 +102,14 @@ export function RankingsGraphicsPanel({
 
   return (
     <div className="flex flex-col gap-8">
-      {/* Header */}
-      <div className="space-y-1">
-        <h3 className="text-xl font-bold text-foreground">Análisis Visual</h3>
-        <p className="text-sm text-muted-foreground">
-          Gráficos interactivos de tus preferencias cinematográficas
-        </p>
-      </div>
+      {/*
+       <div className="space-y-1">
+       <h3 className="text-xl font-bold text-foreground">Análisis Visual</h3>
+       <p className="text-sm text-muted-foreground">
+       Gráficos interactivos de tus preferencias cinematográficas
+       </p>
+    </div>
+    */}
 
       {/* Stats Grid */}
       {data.length > 0 && (
