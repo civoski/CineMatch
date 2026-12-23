@@ -33,13 +33,13 @@ export function LandingHero() {
         <div className="mt-2">
           <div className="flex flex-col items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-4 text-2xl font-semibold tracking-wide leading-relaxed text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-2xl md:text-3xl">
            <span>
-             Importá tus películas y descubrí tu identidad cinematográfica.
+             Importa tus películas y descubre tu identidad cinematográfica.
            </span>
            <span>
-             Explorá rankings de directores, actores, guionistas, fotografía y música.
+             Explora tus rankings de directores, actores, guionistas, fotografía, música, años y géneros.
           </span>
           <span>
-             Descubrí las conexiones entre tus películas favoritas y sus creadores.
+             Revela las conexiones entre tus películas favoritas y sus creadores.
           </span>
           </div>
         </div>
@@ -81,7 +81,15 @@ export function LandingHero() {
           <TrendingCarousel />
         </div>
         */}
-      </WavyBackground>
+            </WavyBackground>
+
+      {/* Mensaje sobre importación de listas */}
+      <div className="mx-4 mb-8 rounded-2xl bg-[#090b0a] px-6 py-4 text-center sm:mx-6 md:mx-8">
+        
+        <p className="mt-2 text-sm text-white/75 sm:text-base">
+          Importa tus listas de IMDb, TMDb o Letterboxd y empezá a descubrir tu cinefilia.
+        </p>
+      </div>
     </section>
   );
 }
