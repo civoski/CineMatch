@@ -36,7 +36,7 @@ export function LandingHero() {
              Importa tus películas y descubre tu identidad cinematográfica.
            </span>
            <span>
-             Explora tus rankings de directores, actores, guionistas, fotografía, música, años y géneros.
+             Explora tus rankings de directores, actores, guionistas, fotografía y música.
           </span>
           <span>
              Revela las conexiones entre tus películas favoritas y sus creadores.
