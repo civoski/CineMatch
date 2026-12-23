@@ -43,10 +43,14 @@ export function LandingHero() {
           </span>
           </div>
         </div>
-
-        <p className="mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">
+         {/* Mensaje sobre importación de listas */}
+          <div className="mx-4 mb-8 rounded-2xl bg-[#090b0a] px-6 py-4 text-center sm:mx-6 md:mx-8">
+        
+          <p className="mt-2 text-base text-white/85 sm:text-lg">
+          Importa tus listas de IMDb, TMDb o Letterboxd y empezá a descubrir tu cinefilia.
+          </p>
+          </div>
           
-        </p>
 
           
           {/*
@@ -83,13 +87,7 @@ export function LandingHero() {
         */}
             </WavyBackground>
 
-      {/* Mensaje sobre importación de listas */}
-      <div className="mx-4 mb-8 rounded-2xl bg-[#090b0a] px-6 py-4 text-center sm:mx-6 md:mx-8">
-        
-        <p className="mt-2 text-sm text-white/75 sm:text-base">
-          Importa tus listas de IMDb, TMDb o Letterboxd y empezá a descubrir tu cinefilia.
-        </p>
-      </div>
+      
     </section>
   );
 }
