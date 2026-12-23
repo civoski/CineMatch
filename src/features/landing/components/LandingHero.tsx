@@ -31,7 +31,7 @@ export function LandingHero() {
           </div>
 
         <div className="mt-2">
-          <div className="flex flex-col items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-4 text-xl font-semibold tracking-wide leading-relaxed text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-xl md:text-2xl">
+          <div className="flex flex-col items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-4 text-2xl font-semibold tracking-wide leading-relaxed text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-2xl md:text-3xl
            <span>
              Importá tus películas y descubrí tu identidad cinematográfica.
            </span>
