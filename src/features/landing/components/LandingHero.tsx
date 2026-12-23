@@ -46,8 +46,8 @@ export function LandingHero() {
          {/* Mensaje sobre importación de listas */}
           <div className="mx-4 mb-8 rounded-2xl bg-[#090b0a] px-6 py-4 text-center sm:mx-6 md:mx-8">
         
-          <p className="mt-2 text-base text-white/85 sm:text-lg">
-          Importa tus listas de IMDb, TMDb o Letterboxd y empezá a descubrir tu cinefilia.
+          <p className="mt-2 text-lg font-medium text-white/90 sm:text-xl md:text-2xl">
+          Importa tus listas de IMDb, TMDb o Letterboxd y empieza a descubrir tu cinefilia.
           </p>
           </div>
           
