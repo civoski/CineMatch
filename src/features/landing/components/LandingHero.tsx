@@ -31,13 +31,17 @@ export function LandingHero() {
           </div>
 
         <div className="mt-2">
-          <span className="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-2 text-lg font-semibold tracking-widest text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-lg">
-            Importa tu lista de IMDb, TMDb o Letterboxd y descubre tu cinefilia dando un paseo por tus gustos.
-            <br />
-            Grafica rankings de actores y cineastas según la puntuación que le has dado a cada film.
-            <br />
-            Repasa sus filmografías y biografías.
+          <div className="flex flex-col items-center rounded-full border border-primary/20 bg-primary/5 px-6 py-4 text-xl font-semibold tracking-wide leading-relaxed text-primary shadow-sm backdrop-blur-md dark:border-white/20 dark:bg-white/10 dark:text-foreground/90 sm:text-xl md:text-2xl">
+           <span>
+             Importá tus películas y descubrí tu identidad cinematográfica.
+           </span>
+           <span>
+             Explorá rankings de directores, actores, guionistas, fotografía y música.
           </span>
+          <span>
+             Descubrí las conexiones entre tus películas favoritas y sus creadores.
+          </span>
+          </div>
         </div>
 
         <p className="mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl">
