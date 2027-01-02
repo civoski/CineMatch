@@ -151,10 +151,12 @@ export default async function AnalysisPage() {
         Header se renderiza inmediatamente gracias a Suspense
         Las animaciones de reveal se mantienen para mejor UX
       */}
+      {/*
       <PageHeader
         title="Análisis de cinefilia"
         description="Visualiza y explora las tendencias de tu colección de cine."
       />
+      */}
 
       {/* Alerta de películas sin calificar - carga independiente */}
       <Suspense fallback={null}>
